@@ -7,4 +7,5 @@ Welcome to the market-analysis wiki!
 
 ### Work flow:
 * Waffle
+* Pre-deployment branch is <staging>
 
